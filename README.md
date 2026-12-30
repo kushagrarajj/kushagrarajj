@@ -22,10 +22,10 @@
 
 ## 🌐 Connect with Me  
 <p align="left">
-<a href="https://www.instagram.com/a6hishek01/" target="blank">
+<a href="https://www.instagram.com/kushagra_rajj/" target="blank">
 <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/abhishek266/" target="blank">
+<a href="https://www.linkedin.com/in/kushagrarajj18/" target="blank">
 <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"/>
 </a>
 </p>
